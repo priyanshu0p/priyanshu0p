@@ -1,10 +1,12 @@
 ## Hi there 👋
 
+<!--
 ## 🚀 Open Source Contributions
 
 | Project | Contribution | Status |
 |---------|-------------|--------|
 | [Open Source Contribution Atelier](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier) | Added automated keyboard and browser navigation tests using Playwright | [🟣 Merged #4006](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4006) |
+-->
 
 <!--
 **priyanshu0p/priyanshu0p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
