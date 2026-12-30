@@ -1,3 +1,168 @@
-<p align="center">
-  <a href="https://githubcard.com/priyanshu0p/card?utm_source=github&amp;utm_medium=readme&amp;template=pro-terminal"><img src="https://githubcard.com/priyanshu0p.svg?template=pro-terminal" alt="GitHub profile card" width="600" /></a>
-</p>
+{
+  "widgets": [
+    {
+      "widgetId": "wrapped-intro",
+      "name": "Wrapped-intro Widget",
+      "position": {
+        "x": 16,
+        "y": 16
+      },
+      "size": {
+        "width": 768,
+        "height": 190
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1798635695252_0"
+    },
+    {
+      "widgetId": "wrapped-top-languages",
+      "name": "Wrapped-top-languages Widget",
+      "position": {
+        "x": 16,
+        "y": 222
+      },
+      "size": {
+        "width": 476,
+        "height": 340
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798635695252_1"
+    },
+    {
+      "widgetId": "wrapped-receipt",
+      "name": "Wrapped-receipt Widget",
+      "position": {
+        "x": 508,
+        "y": 222
+      },
+      "size": {
+        "width": 276,
+        "height": 340
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1798635695252_2"
+    },
+    {
+      "widgetId": "wrapped-total-commits",
+      "name": "Wrapped-total-commits Widget",
+      "position": {
+        "x": 16,
+        "y": 578
+      },
+      "size": {
+        "width": 768,
+        "height": 210
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1798635695252_3"
+    },
+    {
+      "widgetId": "wrapped-persona",
+      "name": "Wrapped-persona Widget",
+      "position": {
+        "x": 16,
+        "y": 804
+      },
+      "size": {
+        "width": 376,
+        "height": 250
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5,
+      "instanceId": "widget_1798635695252_4"
+    },
+    {
+      "widgetId": "wrapped-top-repo",
+      "name": "Wrapped-top-repo Widget",
+      "position": {
+        "x": 408,
+        "y": 804
+      },
+      "size": {
+        "width": 376,
+        "height": 250
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1798635695252_5"
+    },
+    {
+      "widgetId": "wrapped-eras",
+      "name": "Wrapped-eras Widget",
+      "position": {
+        "x": 16,
+        "y": 1070
+      },
+      "size": {
+        "width": 768,
+        "height": 244
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7,
+      "instanceId": "widget_1798635695252_6"
+    },
+    {
+      "widgetId": "wrapped-summary",
+      "name": "Wrapped-summary Widget",
+      "position": {
+        "x": 16,
+        "y": 1330
+      },
+      "size": {
+        "width": 768,
+        "height": 250
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8,
+      "instanceId": "widget_1798635695252_7"
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#0B0B0D",
+    "textColor": "#FFFFFF",
+    "accentColor": "#C6F432",
+    "borderColor": "#2D0F59",
+    "fontFamily": "'Inter Tight', 'Helvetica Neue', Arial, sans-serif",
+    "borderRadius": 16,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "wrapped"
+  },
+  "templateId": "wrapped"
+}
