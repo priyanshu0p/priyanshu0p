@@ -5,7 +5,7 @@
 <p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=HTML%20%C2%B7%20Python%20%C2%B7%20CSS%20%C2%B7%20JavaScript" alt="" /></a></p>
 <p><img src="https://img.shields.io/badge/Location-delhi_%2C_india-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: delhi , india" /></p>
 <p><a href="https://github.com/priyanshu0p"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=priyanshu0p&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+
 <img src="https://img.shields.io/github/followers/priyanshu0p?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/priyanshu0p?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
