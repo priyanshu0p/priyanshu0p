@@ -9,3 +9,10 @@
 [![priyanshu0p's GitHub badges](https://gitshine.com/badges/priyanshu0p)](https://gitshine.com/stats/priyanshu0p#badges)
 
 See my year on GitHub: [priyanshu0p's GitHub Wrapped](https://gitshine.com/wrapped/priyanshu0p)
+
+### Open Source Contributions
+
+- [Open Source Contribution Atelier](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4006)
+  — Added Playwright tests for 404 page navigation and accessibility.
+
+[View all merged contributions →](https://github.com/search?q=is%3Apr+author%3Apriyanshu0p+-user%3Apriyanshu0p+is%3Amerged&type=pullrequests)
