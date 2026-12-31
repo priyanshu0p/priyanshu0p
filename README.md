@@ -16,5 +16,6 @@ See my year on GitHub: [priyanshu0p's GitHub Wrapped](https://gitshine.com/wrapp
 |---|---|---|---|
 | Open Source Contribution Atelier | Added search pagination and keyboard focus management | [#4007](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4007) | 🟣 Merged |
 | Open Source Contribution Atelier | Added Playwright tests for 404 page navigation and accessibility | [#4006](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4006) | 🟣 Merged |
+| Tabscape | Added gradient underline animation for links with keyboard focus support | [#22](https://github.com/heyjeay/tabscape/pull/22) | 🟢 Open |
 
 [View all contributions →](https://github.com/search?q=author%3Apriyanshu0p+-user%3Apriyanshu0p+is%3Apr+sort%3Acreated-desc&type=pullrequests)
