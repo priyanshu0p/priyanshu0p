@@ -12,8 +12,8 @@ See my year on GitHub: [priyanshu0p's GitHub Wrapped](https://gitshine.com/wrapp
 
 ### Open Source Contributions
 
-| Project | Contribution | PR | Status |
-|---|---|---|---|
+| Project | Contribution | PR |
+|---|---|---|
 | Open Source Contribution Atelier | Added search pagination and keyboard focus management | [#4007](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4007) | 
 | MindSpace | Secured mind map conversion and integrated Gemini with user consent controls | [#49](https://github.com/Yashraj-Jangra/MindSpace-intelligent-knowledge-workspace/pull/49) | 
 | Open Source Contribution Atelier | Added Playwright tests for 404 page navigation and accessibility | [#4006](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/4006) | 
